@@ -1,0 +1,14 @@
+C:\Users\70711113408\Desktop\atividade\minhaatividade\bin\Debug\net8.0\minhaatividade.exe
+C:\Users\70711113408\Desktop\atividade\minhaatividade\bin\Debug\net8.0\minhaatividade.deps.json
+C:\Users\70711113408\Desktop\atividade\minhaatividade\bin\Debug\net8.0\minhaatividade.runtimeconfig.json
+C:\Users\70711113408\Desktop\atividade\minhaatividade\bin\Debug\net8.0\minhaatividade.dll
+C:\Users\70711113408\Desktop\atividade\minhaatividade\bin\Debug\net8.0\minhaatividade.pdb
+C:\Users\70711113408\Desktop\atividade\minhaatividade\obj\Debug\net8.0\minhaatividade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\70711113408\Desktop\atividade\minhaatividade\obj\Debug\net8.0\minhaatividade.AssemblyInfoInputs.cache
+C:\Users\70711113408\Desktop\atividade\minhaatividade\obj\Debug\net8.0\minhaatividade.AssemblyInfo.cs
+C:\Users\70711113408\Desktop\atividade\minhaatividade\obj\Debug\net8.0\minhaatividade.csproj.CoreCompileInputs.cache
+C:\Users\70711113408\Desktop\atividade\minhaatividade\obj\Debug\net8.0\minhaatividade.dll
+C:\Users\70711113408\Desktop\atividade\minhaatividade\obj\Debug\net8.0\refint\minhaatividade.dll
+C:\Users\70711113408\Desktop\atividade\minhaatividade\obj\Debug\net8.0\minhaatividade.pdb
+C:\Users\70711113408\Desktop\atividade\minhaatividade\obj\Debug\net8.0\minhaatividade.genruntimeconfig.cache
+C:\Users\70711113408\Desktop\atividade\minhaatividade\obj\Debug\net8.0\ref\minhaatividade.dll
